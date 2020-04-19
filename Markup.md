@@ -1,1 +1,2 @@
-<ref>[http://www.nytimes.com/article_name.html Article in ''The New York Times'']</ref>
+
+[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
