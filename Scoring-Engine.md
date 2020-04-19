@@ -1,5 +1,5 @@
 # Overview
-## The problem
+## The Problem
 The NECCDC competition has used a scoring engine for the last several years that while functional, has several limitations including:
 * Scalability Issues
 * Lack of On the fly addition of checks
