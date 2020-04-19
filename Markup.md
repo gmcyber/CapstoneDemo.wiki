@@ -1,0 +1,1 @@
+<ref>[http://www.nytimes.com/article_name.html Article in ''The New York Times'']</ref>
