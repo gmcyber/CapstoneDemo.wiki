@@ -1,3 +1,3 @@
 # Bilbo Baggin's Captone Wiki
 
-## Overview and Abstract
+## Initial Capstone Topic Ideas
