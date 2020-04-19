@@ -1,4 +1,4 @@
-# Bilbo Baggin's Captone Wiki
+# Bilbo's Captone Wiki
 
 ## Initial Capstone Topic Ideas
 * [[ Scoring Engine ]]
@@ -9,3 +9,6 @@
 * [[ Scoring Engine Decomposition ]]
 * [[ GNS Decomposition ]]
 * [[ Cloud vs. CYBER.LOCAL Decomposition ]]
+
+## Capstone Advice
+[[ Markup ]]
