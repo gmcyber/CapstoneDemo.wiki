@@ -1,3 +1,3 @@
-[Scoring Engine MindMup ](link goes here)
+[Scoring Engine MindMup](link goes here)
 
 # Categories
