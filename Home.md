@@ -2,5 +2,10 @@
 
 ## Initial Capstone Topic Ideas
 * [[ Scoring Engine ]]
-* [[ Service - Project, Transition CNCS to GNS3 ]]
-* [[ Cost analysis, Public Cloud versus CYBER.LOCAL for student virtualization environments]]
+* [[ GNS3 ]]
+* [[ Cloud vs. CYBER.LOCAL]]
+
+## Topic Decomposition
+* [[ Scoring Engine Decomposition ]]
+* [[ GNS Decomposition ]]
+* [[ Cloud vs. CYBER.LOCAL Decomposition ]]
