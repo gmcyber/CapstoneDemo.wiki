@@ -10,5 +10,5 @@
 * [[ GNS Decomposition ]]
 * [[ Cloud vs. CYBER.LOCAL Decomposition ]]
 
-## Capstone Advice
+## Capstone Resources
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
