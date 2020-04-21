@@ -1,4 +1,4 @@
-# Bilbo's Captone Wiki
+# GMCyber's Captone Wiki
 
 ## Initial Capstone Topic Ideas
 * [[ Scoring Engine ]]
