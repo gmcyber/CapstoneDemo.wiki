@@ -12,7 +12,7 @@ The NECCDC competition has used a scoring engine for the last several years that
 ## The Topic
 * Gather requirements from the NECCDC community to include coaches, team captains (red, black, blue and white) for a scoring engine
 * Prioritize those requirements
-* Investigate existing scoring engines and Network Management/SLA products for their ability to meet or exceed the requirements
+* Investigate existing scoring engines and Network Management/SLA products for their ability to meet or exceed the requirements to include the current scoring engine.
 * Perform a "bake-off" with the three products scoring highest on requirements compliance and customizability
 * select a product
 * Integrate unsupported, but high priority requirements
