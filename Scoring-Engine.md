@@ -1,4 +1,5 @@
 # Overview
+This is an example service project performed for the benefit of others such as the NECCDC Community.  It requires someone in the community to serve as a customer or liaison.
 ## The Problem
 The NECCDC competition has used a scoring engine for the last several years that while functional, has several limitations including:
 * Scalability Issues
