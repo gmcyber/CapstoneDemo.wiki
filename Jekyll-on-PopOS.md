@@ -6,3 +6,7 @@ echo 'export PATH="$HOME/gems/bin:$PATH"' >> ~/.bashrc
 source ~/.bashrc
 gem install jekyll bundler
 ```
+* In the project folder
+```bash
+jekyll new . --force
+```
