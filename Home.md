@@ -14,8 +14,8 @@
 * [[ Next Gen CYBER.LOCAL and vSphere - Decomposition ]]
 
 ## Capstone 
-* [ Design Project 1 ]
-* [ Design Project 2 ]
+* [[ Design Project 1 ]]
+* [[ Design Project 2 ]]
 ## Capstone Resources
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [[Jekyll on PopOS]]
