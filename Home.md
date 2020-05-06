@@ -2,7 +2,7 @@
 This is a sample Wiki for capstone students and will be completed in-lieu of a traditional capstone design proposal and implementation final paper.
 ## Gmcyber
 
-| :bulb: | |
+| :bulb: | This section captures information about the author |
 | --: | --: |
 
 * [[About]]
