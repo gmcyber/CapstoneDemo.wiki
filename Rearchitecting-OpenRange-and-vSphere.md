@@ -1,0 +1,3 @@
+In 2016, CNCS purchased a used Dell Server from eBay, installed vSphere on it and put it on a desk in Foster.  This system was used to run the Fall 2016 SEC350 sections.  Today we have over a dozen hypervisors that have been put in the Champlain Datacenter.
+
+The Course vSphere enviornments are managed through a series of Powershell Classes and Modules that were inherited from Champlain Online, converted to Object Oriented constructs with Powershell 5.  Although the current architecture works well for current course loads, we are not taking advantage of the clustering and load balancing capabilities of vSphere.  This project will focus on a bottoms up rapid redesign of our class virtualization environment.
