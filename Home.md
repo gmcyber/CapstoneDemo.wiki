@@ -1,5 +1,10 @@
 # GMCyber's Captone Wiki
 
+## Gmcyber
+* [[About]]
+* [LinkedIn](https://www.linkedin.com/in/devinpaden/)
+* [email](dpaden@champlain.edu)
+
 ## Capstone Topic Ideas
 * [[ Scoring Engine ]]
 * [[ Next Gen CYBER.LOCAL and vSphere ]]
