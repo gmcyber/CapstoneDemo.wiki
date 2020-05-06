@@ -2,7 +2,7 @@
 This is a sample Wiki for capstone students and will be completed in-lieu of a traditional capstone design proposal and implementation final paper.  Before hopping in, spend some time on the project [readme](https://github.com/gmcyber/CapstoneDemo/blob/master/README.md).
 ## Gmcyber
 
-> :bulb: This section captures information about the author
+> :bulb: This section captures information about the author(s).
 
 * [[About]]
 * [LinkedIn](https://www.linkedin.com/in/devinpaden/)
