@@ -4,7 +4,7 @@
 * [[ Scoring Engine ]]
 * [[ GNS3 ]]
 * [[ Cloud vs. CYBER.LOCAL]]
-
+* [[ Ansibilizing CYBER.LOCAL and vSphere ]]
 ## Topic Decomposition
 * [[ Scoring Engine Decomposition ]]
 * [[ GNS Decomposition ]]
