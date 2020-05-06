@@ -1,1 +1,1 @@
-Copyright Bilbo Baggins, Champlain College 2020
+Copyright gmcyber, 2020
