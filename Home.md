@@ -19,7 +19,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 ## Capstone 
 * [[ Design Project 1 ]]
 * [[ Design Project 2 ]]
-## Capstone Resources
+## Capstone Documentation Resources
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [:guitar: Cheat Sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)
 * [[Jekyll on PopOS]]
