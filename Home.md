@@ -1,7 +1,9 @@
 # GMCyber's Captone Wiki
 This is a sample Wiki for capstone students and will be completed in-lieu of a traditional capstone design proposal and implementation final paper.
 ## Gmcyber
-:bulb:
+| :bulb: | |
+| | |
+
 * [[About]]
 * [LinkedIn](https://www.linkedin.com/in/devinpaden/)
 * [email](mailto:dpaden@champlain.edu)
