@@ -1,4 +1,4 @@
-# GMCyber's Captone Wiki
+# GMCyber's Sample Captone Wiki
 This is a sample Wiki for capstone students and will be completed in-lieu of a traditional capstone design proposal and implementation final paper.
 ## Gmcyber
 
