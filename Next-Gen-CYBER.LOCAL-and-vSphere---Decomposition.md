@@ -1,2 +1,3 @@
 >:bulb: The following illustration uses MindMup, a mind mapping tool that is integrated with googledrive.  It allows one to visually scope and explain the nuances of a proposed project.  Note that each leaf node is decomposed from a parent node and that where possible, notes and assumptions are included.
-[Draft MindMup](https://drive.google.com/file/d/1t__EO25BnQTo9i58cyw3n7jv_37Nxfxt/view?usp=sharing)
+
+* [Draft MindMup](https://drive.google.com/file/d/1t__EO25BnQTo9i58cyw3n7jv_37Nxfxt/view?usp=sharing)
