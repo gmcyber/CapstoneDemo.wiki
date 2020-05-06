@@ -3,7 +3,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 ## Gmcyber
 
 | :bulb: | |
-| | |
+| --: | --: |
 
 * [[About]]
 * [LinkedIn](https://www.linkedin.com/in/devinpaden/)
