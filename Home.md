@@ -10,7 +10,6 @@
 * [[ Next Gen CYBER.LOCAL and vSphere ]]
 ## Topic Decomposition
 * [[ Scoring Engine Decomposition ]]
-* [[ GNS Decomposition ]]
 * [[ Next Gen CYBER.LOCAL and vSphere - Decomposition ]]
 
 ## Capstone 
