@@ -1,6 +1,6 @@
 # GMCyber's Captone Wiki
 
-## Initial Capstone Topic Ideas
+## Capstone Topic Ideas
 * [[ Scoring Engine ]]
 * [[ Next Gen CYBER.LOCAL and vSphere ]]
 ## Topic Decomposition
