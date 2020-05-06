@@ -6,7 +6,7 @@
 ## Topic Decomposition
 * [[ Scoring Engine Decomposition ]]
 * [[ GNS Decomposition ]]
-* [[ Cloud vs. CYBER.LOCAL Decomposition ]]
+* [[ Next Gen CYBER.LOCAL and vSphere - Decomposition ]]
 
 ## Capstone Resources
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
