@@ -3,7 +3,7 @@
 ## Gmcyber
 * [[About]]
 * [LinkedIn](https://www.linkedin.com/in/devinpaden/)
-* [email](mailto: dpaden@champlain.edu)
+* [email](mailto:dpaden@champlain.edu)
 
 ## Capstone Topic Ideas
 * [[ Scoring Engine ]]
