@@ -1,5 +1,5 @@
 # GMCyber's Sample Captone Wiki
-This is a sample Wiki for capstone students and will be completed in-lieu of a traditional capstone design proposal and implementation final paper.
+This is a sample Wiki for capstone students and will be completed in-lieu of a traditional capstone design proposal and implementation final paper.  Before hopping in, spend some time on the project [readme](readme.md)
 ## Gmcyber
 
 > :bulb: This section captures information about the author
