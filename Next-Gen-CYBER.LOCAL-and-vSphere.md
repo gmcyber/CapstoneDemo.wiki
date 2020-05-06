@@ -13,5 +13,5 @@ The Course vSphere enviornments are managed through a series of Powershell Class
 * Redundant Storage arrays should also be clustered (this depends on a purchase)
 * Professors should have the ability to access and modify student VMs. 
 
-* The Topic
-This project will focus on a bottoms up rapid redesign of CYBER.LOCAL and our class virtualization environment.  This will include a rewrite and re-hosting of our [provisioning scripts](https://github.com/gmcyber/openrange) from Powershell to the Ansible Framework.
+# The Topic
+This project will focus on a bottoms up rapid redesign of CYBER.LOCAL and our class virtualization environment, addressing the above problems.  This will include a rewrite and re-hosting of our [provisioning scripts](https://github.com/gmcyber/openrange) from Powershell to the Ansible Framework.
