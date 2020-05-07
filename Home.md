@@ -16,8 +16,10 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [[ Next Gen CYBER.LOCAL and vSphere - Decomposition ]]
 
 ## Capstone 
-* [[ Design Project 1 ]]
-* [[ Design Project 2 ]]
+* Preliminary Design
+  * [[ Design Project 1 ]]
+  * [[ Design Project 2 ]]
+* [[ Capstone Topic ]]
 ## Capstone Documentation Resources
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [:guitar: Cheat Sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)
