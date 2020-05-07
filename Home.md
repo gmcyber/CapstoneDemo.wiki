@@ -6,7 +6,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 
 * [[About]]
 * [LinkedIn](https://www.linkedin.com/in/devinpaden/)
-* [:e-mail:](mailto:dpaden@champlain.edu)
+* [email](mailto:dpaden@champlain.edu)
 
 ## Capstone Topic Ideas
 * [[ Scoring Engine ]]
