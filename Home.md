@@ -11,9 +11,6 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 ## Capstone Topic Ideas
 * [[ The Covid Gym Application ]]
 * [[ Next Gen CYBER.LOCAL and vSphere ]]
-## Topic Decomposition
-* [[ Next Gen CYBER.LOCAL and vSphere - Decomposition ]]
-* [[ Covid Gym Decomposition ]]
 
 ## Capstone 
 * Preliminary Design
