@@ -1,3 +1,5 @@
+# The Topic
+This project will focus on a bottoms up rapid redesign of CYBER.LOCAL and our class virtualization environment, addressing the above problems.  This will include a rewrite and re-hosting of our [provisioning scripts](https://github.com/gmcyber/openrange) from Powershell to the Ansible Framework.
 # Overview
 In 2016, CNCS purchased a used Dell Server from eBay, installed vSphere on it and put it on a desk in Foster.  This system was used to run the Fall 2016 SEC350 sections.  Today we have over a dozen hypervisors that have been put in the Champlain Datacenter.
 
@@ -12,6 +14,3 @@ The Course vSphere enviornments are managed through a series of Powershell Class
 * Dynamic load balancing using vSphere clustering and vMotion should be implemented
 * Redundant Storage arrays should also be clustered (this depends on a purchase)
 * Professors should have the ability to access and modify student VMs. 
-
-# The Topic
-This project will focus on a bottoms up rapid redesign of CYBER.LOCAL and our class virtualization environment, addressing the above problems.  This will include a rewrite and re-hosting of our [provisioning scripts](https://github.com/gmcyber/openrange) from Powershell to the Ansible Framework.
