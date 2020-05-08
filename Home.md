@@ -13,6 +13,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [[ Next Gen CYBER.LOCAL and vSphere ]]
 ## Topic Decomposition
 * [[ Next Gen CYBER.LOCAL and vSphere - Decomposition ]]
+* [[ Covid Gym Decomposition ]]
 
 ## Capstone 
 * Preliminary Design
