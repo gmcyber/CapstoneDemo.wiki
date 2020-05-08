@@ -9,10 +9,9 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [email](mailto:dpaden@champlain.edu)
 
 ## Capstone Topic Ideas
-* [[ Scoring Engine ]]
+* [[ The Covid Gym Application ]]
 * [[ Next Gen CYBER.LOCAL and vSphere ]]
 ## Topic Decomposition
-* [[ Scoring Engine Decomposition ]]
 * [[ Next Gen CYBER.LOCAL and vSphere - Decomposition ]]
 
 ## Capstone 
