@@ -14,3 +14,6 @@ The Course vSphere enviornments are managed through a series of Powershell Class
 * Dynamic load balancing using vSphere clustering and vMotion should be implemented
 * Redundant Storage arrays should also be clustered (this depends on a purchase)
 * Professors should have the ability to access and modify student VMs. 
+
+# Topic Decomposition
+* [[ Next Gen CYBER.LOCAL and vSphere - Decomposition ]]
