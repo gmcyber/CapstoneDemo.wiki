@@ -7,4 +7,4 @@ As a member of a Security Operations Staff (SOC), about 6 years ago, I worked in
 Inspired by the "deck" concept and a healthy interest in programming languages and technologies such as C++, RESTful services, database programming and secure service development, I propose to develop a very simple server based application that can be accessed via the web, a console application, a bot (discord or slack) that will remind a user to knock out a randomly selected exercise and will also record their reps, duration, lifted weight depending on the exercise.
 
 # Topic Decomposition
-* [[ Next Gen CYBER.LOCAL and vSphere - Decomposition ]]
+* [[ Covid Gym Decomposition ]]
