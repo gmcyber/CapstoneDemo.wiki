@@ -12,7 +12,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [[ The Covid Gym Application ]]
 * [[ Next Gen CYBER.LOCAL and vSphere ]]
 
-## Capstone 
+## Capstone Projects
 * Preliminary Design
   * [[ Design Project 1 ]]
   * [[ Design Project 2 ]]
