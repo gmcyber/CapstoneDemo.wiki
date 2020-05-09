@@ -24,4 +24,4 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [[Jekyll on PopOS]]
 * [[ Referencing ]]
 
-[anchor-test](references/#anchors-test)
+
