@@ -13,10 +13,10 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [[ The Covid Gym Application ]]
 * [[ Next Gen CYBER.LOCAL and vSphere ]]
 
-## Capstone Projects
-* Preliminary Design
-  * [[ Design Project 1 ]]
-  * [[ Design Project 2 ]]
+## Design Projects
+> :bulb:  Pick the project topic you are most excited about for your first deep dive.  If it look promising, you can continue with it for your first Project or discard it and pursue your secondary idea.  Be flexible and don't lock into your idea just yet.
+* [[ Design Project 1 ]]
+* [[ Design Project 2 ]]
 * [Capstone Topic](Topic)
 * [[ References ]]
 ## Capstone Documentation Resources
