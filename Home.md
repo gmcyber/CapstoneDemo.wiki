@@ -7,7 +7,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [[About]]
 * [LinkedIn](https://www.linkedin.com/in/devinpaden/)
 * [email](mailto:dpaden@champlain.edu)
-
+> :bulb: During design, you are going to pick your top two topic ideas and do some preliminary analysis and decomposition on them to get an idea of the projects overall scope.
 ## Capstone Topic Ideas
 * [[ The Covid Gym Application ]]
 * [[ Next Gen CYBER.LOCAL and vSphere ]]
