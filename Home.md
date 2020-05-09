@@ -20,6 +20,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [Capstone Topic](Topic)
 * [[ References ]]
 ## Capstone Documentation Resources
+> :bulb:  Here are some resources I find useful in creating online capstone documentation
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [:guitar: Cheat Sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)
 * [[Jekyll on PopOS]]
