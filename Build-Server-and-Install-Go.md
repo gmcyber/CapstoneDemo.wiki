@@ -21,3 +21,4 @@ deployer@ubuntu:~/capstone$ ls
 pkg  src
 deployer@ubuntu:~/capstone$
 ```
+* note the export is only good for this session and the ~/capstone directory.  The go get add the external package mux to the go path (pkg and src)
