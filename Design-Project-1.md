@@ -1,6 +1,6 @@
 # Project 1
 ## Restful Web Services with Go.  A hello world application.
-In this design project, I'm going to create a simple client server application that uses REST and the GO programming language and a simple TLS protected curl or web client.  I plan to follow along in  [Yellavula](https://github.com/gmcyber/CapstoneDemo/wiki/references#1) to make this happen.
+In this design project, I'm going to create a simple client server application that uses REST and the GO programming language and a simple TLS protected curl or web client.  I plan to follow along in  [Yellavula](https://github.com/gmcyber/CapstoneDemo/wiki/references#1) to make this happen. Although the actual applied work seems very simple, the bulk of the time spent will be going through the entire text.
 
 ## Project Plan
 * Milestone and Issues
