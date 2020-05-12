@@ -5,3 +5,4 @@ In this design project, I'm going to create a simple client server application t
 ## Project Plan
 * Milestone and Issues
   * [ Project 1 ](https://github.com/gmcyber/CapstoneDemo/milestone/8)
+  * [[Build Server and Install Go]]
