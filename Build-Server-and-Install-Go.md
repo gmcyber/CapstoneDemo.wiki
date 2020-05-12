@@ -32,4 +32,6 @@ Follow on with the instructions on the romansever and romanNumbers source code
 ```bash
 go fmt github.com/gmcyber/CapstoneDemo/romanserver/
 go install github.com/gmcyber/CapstoneDemo/romanserver/
+$GOPATH/bin/romanserver
 ```
+# Test out the application remotely
