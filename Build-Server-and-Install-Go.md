@@ -20,7 +20,8 @@ github.com/gorilla/mux
 ```
 * note the export is only good for this session and the ~/capstone directory.  The go get add the external package mux to the go path (pkg and src)
 
-# The romanserver project from [Yellavula](https://github.com/gmcyber/CapstoneDemo/wiki/references#1)
+# The romanserver test project 
+* from [Yellavula](https://github.com/gmcyber/CapstoneDemo/wiki/references#1) - Building our first service - finding the Roman numeral
 ```bash
 mkdir -p $GOPATH/src/github.com/gmcyber/CapstoneDemo/romanserver
 touch $GOPATH/src/github.com/gmcyber/CapstoneDemo/romanserver/main.go
