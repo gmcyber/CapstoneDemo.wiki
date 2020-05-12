@@ -1,5 +1,6 @@
 # Server
-Ubuntu 18.04 Bionic
+* Ubuntu 18.04 Bionic
+# Install Go and Set the PATH
 ```bash
 wget https://dl.google.com/go/go1.14.2.linux-amd64.tar.gz
 sudo tar xf go1.14.2.linux-amd64.tar.gz -C /usr/local
@@ -7,4 +8,16 @@ ls -l /usr/local/go/
 echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.profile 
 source ~/.profile 
 go version
+```
+# Set the go Path
+```bash
+deployer@ubuntu:~/capstone$ pwd
+/home/deployer/capstone
+deployer@ubuntu:~/capstone$ export GOPATH=~/capstone/
+deployer@ubuntu:~/capstone$ go get -u -v github.com/gorilla/mux
+github.com/gorilla/mux (download)
+github.com/gorilla/mux
+deployer@ubuntu:~/capstone$ ls
+pkg  src
+deployer@ubuntu:~/capstone$
 ```
