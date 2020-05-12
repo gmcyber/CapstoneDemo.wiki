@@ -1,3 +1,4 @@
+> :bulb:  Here are some working note and analysis that are associated with one of the issues in my project. This entire activity took around 2 hours.
 # Server
 * Ubuntu 18.04 Bionic
 # Install Go and Set the PATH
