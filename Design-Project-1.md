@@ -1,1 +1,3 @@
-Place Holder for Project 1 Documentation
+# Restful Web Services with Go.  A hello world application.
+* References
+  *[Yellavula](https://github.com/gmcyber/CapstoneDemo/wiki/references#1)
