@@ -35,3 +35,5 @@ go install github.com/gmcyber/CapstoneDemo/romanserver/
 $GOPATH/bin/romanserver
 ```
 # Test out the application remotely
+curl -X GET "http://192.168.229.171:8000/roman_number/5"
+![image](https://user-images.githubusercontent.com/37155987/81723976-a59ccd00-9451-11ea-9697-ddaf23720d6b.png)
