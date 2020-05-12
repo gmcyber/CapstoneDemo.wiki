@@ -1,4 +1,4 @@
-> :bulb:  Here are some working note and analysis that are associated with one of the issues in my project. This entire activity took around 2 hours.
+> :bulb:  Here are some working notes and analysis that are associated with one of the issues in my project. This entire activity took around 2 hours.  When you brief your capstone advisor, you can quickly point to things like this to show your progress against tasks.
 # Server
 * Ubuntu 18.04 Bionic
 # Install Go and Set the PATH
