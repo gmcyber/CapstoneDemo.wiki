@@ -10,14 +10,10 @@ echo "export PATH=$PATH:/usr/local/go/bin" >> ~/.profile
 source ~/.profile 
 go version
 ```
-# Set the go Path
+# Set the Go Path
 ```bash
-deployer@ubuntu:~/capstone$ pwd
-/home/deployer/capstone
-deployer@ubuntu:~/capstone$ export GOPATH=~/CapstoneDemo/restful-exercises/
-deployer@ubuntu:~/capstone$ go get -u -v github.com/gorilla/mux
-github.com/gorilla/mux (download)
-github.com/gorilla/mux
+export GOPATH=~/CapstoneDemo/restful-exercises/
+go get -u -v github.com/gorilla/mux
 ```
 * note the export is only good for this session and the ~/capstone directory.  The go get add the external package mux to the go path (pkg and src)
 
