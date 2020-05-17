@@ -1,3 +1,4 @@
+![CovidGym](https://github.com/gmcyber/CapstoneDemo/blob/master/topics/covid-gym/map.png)
 [MindMap](https://drive.google.com/file/d/162dD5ASFcrC9bEAEi1HaFr2Vm6Gsb4Jo/view?usp=sharing)
 > :bulb:  The following outline is markdown export from mindmup, which is a very helpful feature.
 
