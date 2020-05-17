@@ -3,7 +3,7 @@ This project will focus on a bottoms up rapid redesign of CYBER.LOCAL and our cl
 # Overview
 In 2016, CNCS purchased a used Dell Server from eBay, installed vSphere on it and put it on a desk in Foster.  This system was used to run the Fall 2016 SEC350 sections.  Today we have over a dozen hypervisors that have been put in the Champlain Datacenter.
 
-## The Problem
+## Topic Description
 ### CYBER.LOCAL
 CYBER.LOCAL is the classroom domain used by students and professors when working in the three labs course virtualization environment.  The following problems represent a few areas for improvement.
 * Credentials, CYBER.LOCAL should honor Champlain credentials as opposed to having its own independent set
