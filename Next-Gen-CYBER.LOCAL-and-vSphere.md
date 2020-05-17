@@ -6,7 +6,7 @@ In 2016, CNCS purchased a used Dell Server from eBay, installed vSphere on it an
 ## The Problem
 ### CYBER.LOCAL
 CYBER.LOCAL is the classroom domain used by students and professors when working in the three labs course virtualization environment.  The following problems represent a few areas for improvement.
-* Credentials, CYBER.LOCAL should honor Champlain credential as opposed to having its own independent set
+* Credentials, CYBER.LOCAL should honor Champlain credentials as opposed to having its own independent set
 * IP Address space is limited, we should move from 'C' to 'B' in the Foster Networking lab as well as within the Datacenter network.  This would allow a larger number of hosts within the same collision domain.
 * Many cyber.local resources use self signed certificates, this should be fixed prior to the Fall semester
 ### vSphere
