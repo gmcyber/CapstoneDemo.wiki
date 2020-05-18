@@ -8,6 +8,8 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [LinkedIn](https://www.linkedin.com/in/devinpaden/)
 * [email](mailto:dpaden@champlain.edu)
 
+# Capstone Design (CCC-410)
+
 ## Capstone Topic Ideas
 > :bulb: During design, you are going to pick your top two topic ideas and do some preliminary analysis and decomposition on them to get an idea of the projects overall scope.
 * [[ The Covid Gym Application ]]
@@ -19,6 +21,8 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [[ Design Project 2 ]]
 * [Capstone Topic](Topic)
 * [[ References ]]
+
+# Capstone Implementation (CCC-412)
 ## Capstone Documentation Resources
 > :bulb:  Here are some resources I find useful in creating online capstone documentation
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
