@@ -1,6 +1,7 @@
 * [Home](Home)
 * [Capstone Topic](Topic)
 * Design
+  * [Topic Ideas](https://github.com/gmcyber/CapstoneDemo/wiki#capstone-topic-ideas)
   * [[Design Project 1]]
   * [[Design Project 2]]
 ---
