@@ -1,8 +1,8 @@
 > :bulb: Github Markup style doesn't provide a lot of tools for generating citations.  We will use a Bibliography that looks like this on a single page.  Pick a standard like MLA, APA and use a tool such as Zotero to generate and manage.  Your job will be to create the anchors in this table and then reference the table using inline citations shown elsewhere.  Use a variety of sources like books, journals and websites (particularly for late breaking and highly technical information)
 
-| | Citation |
-| -- |----------|
-| [1](references#1) | [HANDS-ON RESTFUL WEB SERVICES WITH GO, 2ND EDITION, by NAREN YELLAVULA, PACKT Publishing, 2020](https://learning.oreilly.com/library/view/building-restful-web/9781788294287/).|
-| [2](references#2) | kexugit. C++ - Bringing RESTful Services to C++ Developers. https://docs.microsoft.com/en-us/archive/msdn-magazine/2013/august/c-bringing-restful-services-to-c-developers. Accessed 9 May 2020.|
-| [3](references#3) | Fielding, Roy Thomas. Architectural Styles and the Design of Network-Based Software Architectures. UNIVERSITY OF CALIFORNIA, IRVINE, 2000. https://www.ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation_2up.pdf. |
-| [4](references#4) |
+| | Citation | Notes |
+| -- |----------| -- |
+| [1](references#1) | [HANDS-ON RESTFUL WEB SERVICES WITH GO, 2ND EDITION, by NAREN YELLAVULA, PACKT Publishing, 2020](https://learning.oreilly.com/library/view/building-restful-web/9781788294287/).| |
+| [2](references#2) | kexugit. C++ - Bringing RESTful Services to C++ Developers. https://docs.microsoft.com/en-us/archive/msdn-magazine/2013/august/c-bringing-restful-services-to-c-developers. Accessed 9 May 2020.| |
+| [3](references#3) | Fielding, Roy Thomas. Architectural Styles and the Design of Network-Based Software Architectures. UNIVERSITY OF CALIFORNIA, IRVINE, 2000. https://www.ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation_2up.pdf. | |
+| [4](references#4) | |
