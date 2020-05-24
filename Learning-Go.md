@@ -5,7 +5,7 @@ mkdir -p $GOPATH/src/github.com/gmcyber/CapstoneDemo/romanserver
 touch $GOPATH/src/github.com/gmcyber/CapstoneDemo/romanserver/main.go
 mkdir -p $GOPATH/src/github.com/gmcyber/CapstoneDemo/romanNumbers
 ```
-Follow on with the instructions on the romansever and romanNumbers source code
+Follow on with the instructions on the romansever and romanNumbers [source code](https://github.com/gmcyber/CapstoneDemo/tree/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo)
 ![image](https://user-images.githubusercontent.com/37155987/81722977-2c50aa80-9450-11ea-832a-51110d7a99df.png)
 
 ```bash
