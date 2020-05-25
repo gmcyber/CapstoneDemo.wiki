@@ -22,6 +22,7 @@ curl -X GET "http://192.168.229.171:8000/roman_number/5"
 
 
 # Chapter 2 Handling Routing for Our REST Services
+* [Chapter 2 Code](https://github.com/gmcyber/CapstoneDemo/tree/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter2)
 ![image](https://user-images.githubusercontent.com/37155987/82821000-46878100-9e71-11ea-8dc7-12198d4986b3.png)
 ## Custom Multiplexer
 > Go is sensitive to where you put in your blocks { }, the opener should be at the end of the first line rather than on a line by itself.
