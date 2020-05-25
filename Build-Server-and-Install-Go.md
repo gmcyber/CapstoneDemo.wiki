@@ -22,3 +22,10 @@ go get -u -v github.com/gorilla/mux
 sudo apt install -y supervisor
 ```
 * Create [/etc/supervisor/conf.d/goproject.conf](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/goproject.conf)
+
+```bash
+sudo supervisorctl reread
+sudo supervisorctl update
+sudo supervisorctl 
+```
+> [:bulb:]  Apparently the book's author is running as root, need to figure how to do all of this with unprivileged user.
