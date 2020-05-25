@@ -21,3 +21,4 @@ go get -u -v github.com/gorilla/mux
 ```bash
 sudo apt install -y supervisor
 ```
+* Create [/etc/supervisor/conf.d/goproject.conf](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/goproject.conf)
