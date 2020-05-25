@@ -16,3 +16,8 @@ export GOPATH=~/CapstoneDemo/restful-exercises/
 go get -u -v github.com/gorilla/mux
 ```
 * note the export is only good for this session and the ~/capstone directory.  The go get add the external package mux to the go path (pkg and src)
+
+# Installation of supervisord
+```bash
+sudo apt install -y supervisor
+```
