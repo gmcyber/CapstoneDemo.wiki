@@ -28,7 +28,7 @@ sudo supervisorctl reread
 sudo supervisorctl update
 sudo supervisorctl 
 ```
-> :bulb:  Apparently the book's author is running as root, need to figure how to do all of this with unprivileged user.
+> :bulb:  Apparently the book's author is running as root, need to figure how to do all of this with unprivileged user.  I've decided to restart my development environment manually rather than having a root account that does so automatically
 
 * Need to install the Node Package manager
 ```bash
