@@ -6,7 +6,7 @@ As a member of a Security Operations Staff, I worked in a "cube-city" consisting
 
 ## Topic Description
 
-Inspired by the "deck" concept and a healthy interest in programming languages and technologies such as C++, RESTful services, database programming and secure service development, I propose to develop a very simple server based application that can be accessed via the web, a console application, bot (discord or slack) that will remind a user to complete out a randomly selected exercise and will also record their reps, duration, lifted weight depending on the exercise and the equipment they have on hand.
+Inspired by the [deck](https://officercandidatesschool.com/2014/08/11/challenge-marsoc-short-long-cards/) concept and a healthy interest in programming languages and technologies such as C++, RESTful services, database programming and secure service development, I propose to develop a very simple server based application that can be accessed via the web, a console application, bot (discord or slack) that will remind a user to complete out a randomly selected exercise and will also record their reps, duration, lifted weight depending on the exercise and the equipment they have on hand.
 
 # Topic Decomposition
 * [[ Covid Gym Decomposition ]]
