@@ -29,3 +29,8 @@ sudo supervisorctl update
 sudo supervisorctl 
 ```
 > :bulb:  Apparently the book's author is running as root, need to figure how to do all of this with unprivileged user.
+
+* Need to install the Node Package manager
+```bash
+sudo apt install -y npm
+``
