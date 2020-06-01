@@ -41,3 +41,12 @@ go get github.com/julienschmidt/httprouter
 
 ## static server
 * [static.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter2/static.go)
+
+## Gorilla Mux
+```bash
+champuser@go:~/CapstoneDemo$ pwd
+/home/champuser/CapstoneDemo
+champuser@go:~/CapstoneDemo$ export GOPATH=~/CapstoneDemo/restful-exercises/
+champuser@go:~/CapstoneDemo$ PATH="$GOPATH/bin:$PATH"
+champuser@go:~/CapstoneDemo$ go get -u github.com/gorilla/mux
+```
