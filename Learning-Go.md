@@ -34,3 +34,5 @@ curl -X GET "http://192.168.229.171:8000/roman_number/5"
 ```bash
 go get github.com/julienschmidt/httprouter
 ```
+> This example code may be vulnerable to traversal and command injection, explore later!
+* [execService.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter2/execService.go)
