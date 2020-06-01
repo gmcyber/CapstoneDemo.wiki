@@ -50,3 +50,5 @@ champuser@go:~/CapstoneDemo$ export GOPATH=~/CapstoneDemo/restful-exercises/
 champuser@go:~/CapstoneDemo$ PATH="$GOPATH/bin:$PATH"
 champuser@go:~/CapstoneDemo$ go get -u github.com/gorilla/mux
 ```
+* [gorillamux.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter2/gorillamux.go)
+![image](https://user-images.githubusercontent.com/37155987/83411580-878a1300-a3e6-11ea-899f-325f3018ec1e.png)
