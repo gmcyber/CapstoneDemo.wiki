@@ -38,3 +38,6 @@ go get github.com/julienschmidt/httprouter
 * [execService.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter2/execService.go)
 
 ![image](https://user-images.githubusercontent.com/37155987/83404211-3a9f4000-a3d8-11ea-84e5-cd7aad905477.png)
+
+## static server
+* [static.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter2/static.go)
