@@ -65,6 +65,8 @@ go get "github.com/gorilla/handlers"
 ```
 ![image](https://user-images.githubusercontent.com/37155987/84054232-1667d400-a981-11ea-99ef-fc4eaa2aa4d4.png)
 
-## RPC
+## net/rpc
 * [rpc-server.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter3/rpc-server.go)
 * [rpc-client.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter3/rpc-client.go)
+
+## gorilla/rpc
