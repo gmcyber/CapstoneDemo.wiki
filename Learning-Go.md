@@ -57,3 +57,8 @@ champuser@go:~/CapstoneDemo$ go get -u github.com/gorilla/mux
 # Chapter 3, Middleware and RPC
 * [city.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter3/city.go)
 ![image](https://user-images.githubusercontent.com/37155987/84052202-3ea20380-a97e-11ea-9991-9e1303f1453e.png)
+
+## Logging Example
+```bash
+go get "github.com/gorilla/handlers"
+```
