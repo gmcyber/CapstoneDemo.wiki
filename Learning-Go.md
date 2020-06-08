@@ -89,3 +89,10 @@ go get github.com/mattn/go-sqlite3
 
 ![image](https://user-images.githubusercontent.com/37155987/84060345-0b657180-a98a-11ea-9fd9-365a88d26c14.png)
 * [crud.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter4/crud.go)
+
+```bash
+
+champuser@go:~/CapstoneDemo/restful-exercises$ echo $GOPATH
+/home/champuser/CapstoneDemo/restful-exercises
+champuser@go:~/CapstoneDemo/restful-exercises$ go build github.com/gmcyber/dbutils
+```
