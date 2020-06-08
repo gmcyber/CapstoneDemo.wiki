@@ -79,3 +79,10 @@ go get github.com/emicklei/go-restful
 ```
 * [basic-restful.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter4/basic-restful.go)
 ![image](https://user-images.githubusercontent.com/37155987/84058197-df94bc80-a986-11ea-9330-ee9f80f1f75d.png)
+
+## CRUD
+
+```bash
+~/CapstoneDemo/restful-exercises/setpaths.sh 
+go get github.com/mattn/go-sqlite3
+```
