@@ -72,3 +72,6 @@ go get "github.com/gorilla/handlers"
 ## gorilla/rpc
 
 # Chapter 4 Simplifying RESTful Services with Popular Go Frameworks
+```bash
+sudo apt-get install sqlite3 libsqlite3-dev
+```
