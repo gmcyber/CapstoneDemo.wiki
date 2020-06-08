@@ -70,3 +70,5 @@ go get "github.com/gorilla/handlers"
 * [rpc-client.go](https://github.com/gmcyber/CapstoneDemo/blob/master/restful-exercises/src/github.com/gmcyber/CapstoneDemo/chapter3/rpc-client.go)
 
 ## gorilla/rpc
+
+# Chapter 4 Simplifying RESTful Services with Popular Go Frameworks
