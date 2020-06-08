@@ -60,5 +60,7 @@ champuser@go:~/CapstoneDemo$ go get -u github.com/gorilla/mux
 
 ## Logging Example
 ```bash
+~/CapstoneDemo/restful-exercises/setpaths.sh
 go get "github.com/gorilla/handlers"
 ```
+![image](https://user-images.githubusercontent.com/37155987/84054232-1667d400-a981-11ea-99ef-fc4eaa2aa4d4.png)
