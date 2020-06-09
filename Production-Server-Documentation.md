@@ -19,3 +19,6 @@ ns-671.awsdns-19.net.
 ```bash
 ssh ubuntu@go.covid-gym.com -i Desktop/aws-keys/redacted.pem
 ```
+
+References
+* https://www.digitalocean.com/community/tutorials/how-to-deploy-a-go-web-application-using-nginx-on-ubuntu-18-04
