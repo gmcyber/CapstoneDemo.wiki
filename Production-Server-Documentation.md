@@ -20,5 +20,12 @@ ns-671.awsdns-19.net.
 ssh ubuntu@go.covid-gym.com -i Desktop/aws-keys/redacted.pem
 ```
 
-References
-* https://www.digitalocean.com/community/tutorials/how-to-deploy-a-go-web-application-using-nginx-on-ubuntu-18-04
+# Install Go
+* Reference
+  * https://www.digitalocean.com/community/tutorials/how-to-deploy-a-go-web-application-using-nginx-on-ubuntu-18-04
+```bash
+curl -O https://dl.google.com/go/go1.14.4.linux-amd64.tar.gz
+sha256sum go1.14.4.linux-amd64.tar.gz 
+sudo tar xf go1.14.4.linux-amd64.tar.gz -C /usr/local/
+sudo chown -R root:root /usr/local/go
+```
