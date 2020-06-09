@@ -32,5 +32,5 @@ sudo chown -R root:root /usr/local/go
 ```
 # Go User
 ```bash
-sudo useradd -m go
+sudo adduser go --disabled-password
 ```
