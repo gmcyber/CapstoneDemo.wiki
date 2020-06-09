@@ -30,7 +30,7 @@ sudo tar xf go1.14.4.linux-amd64.tar.gz -C /usr/local/
 sudo chown -R root:root /usr/local/go
 /usr/local/go/bin/go version
 ```
-# Go User
+# Go User and Profile
 ```bash
 sudo adduser go --disabled-password
 sudo su - go
@@ -42,3 +42,9 @@ echo $PATH
 echo $GOPATH
 go version
 ```
+
+# Go Source Tree and Test
+```bash
+mkdir -p $GOPATH/{bin,src}
+```
+![image](https://user-images.githubusercontent.com/37155987/84150111-669d6f80-aa2f-11ea-960d-f2f2604e9d70.png)
