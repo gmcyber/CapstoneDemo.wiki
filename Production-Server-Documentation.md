@@ -1,9 +1,8 @@
 Create an Elastic IP and associate it with a new Ubuntu 18 Instance
 Instance:  i-01c66a04ec84d9d69 (covid-gym)Elastic IP: 34.231.185.79
 Domain Name is covid-gym.com, registered with godaddy
-Create a hosted zone in ec2 for covid-gym.com
-
-Create an A record for go.covid-gym.com in route 53 that points to 34.231.185.79
+* Create a hosted zone in ec2 for covid-gym.com
+  * Add A records for go.covid-gym.com, covid-gym.com and www.covid-gym.com that point to 34.231.185.79
 
 On Go daddy, change the DNS to use those from Amazon
 <pre>
