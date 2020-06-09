@@ -34,4 +34,11 @@ sudo chown -R root:root /usr/local/go
 ```bash
 sudo adduser go --disabled-password
 sudo su - go
+mkdir go-web
+echo "export GOPATH=$HOME/go-web" >> .profile 
+echo "PATH=$PATH:/usr/local/go/bin:$GOPATH/bin" >> .profile 
+source .profile 
+echo $PATH
+echo $GOPATH
+go version
 ```
