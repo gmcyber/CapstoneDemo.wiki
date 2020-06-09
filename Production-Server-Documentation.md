@@ -54,3 +54,12 @@ mkdir -p $GOPATH/{bin,src}
 ```bash
 sudo systemctl enable goweb
 ```
+
+#nginx
+```bash
+sudo apt-get install nginx
+sudo nano /etc/nginx/sites-available/covid-gym.com
+sudo ln -s /etc/nginx/sites-available/covid-gym.com /etc/nginx/sites-enabled/covid-gym.com
+sudo nginx -s reload
+
+```
