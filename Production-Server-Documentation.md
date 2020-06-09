@@ -77,3 +77,11 @@ server {
 </pre>
 
 # TLS
+```bash
+sudo add-apt-repository ppa:certbot/certbot -y
+sudo apt install python-certbot-nginx
+nano /etc/nginx/sites-available/covid-gym.com 
+sudo nano /etc/nginx/sites-available/covid-gym.com 
+sudo nginx -s reload
+sudo certbot --nginx -d covid-gym.com -d www.covid-gym.com
+```
