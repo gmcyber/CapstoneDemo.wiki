@@ -14,3 +14,8 @@ ns-671.awsdns-19.net.
 </pre>
 ![image](https://user-images.githubusercontent.com/37155987/84142588-0dc7da00-aa23-11ea-90d8-8418db930c18.png)
 ![image](https://user-images.githubusercontent.com/37155987/84142703-410a6900-aa23-11ea-908e-a8ebbec361d5.png)
+
+* Try logging in to the ec2 instance using ssh keys and hostname
+```bash
+ssh ubuntu@go.covid-gym.com -i Desktop/aws-keys/redacted.pem
+```
