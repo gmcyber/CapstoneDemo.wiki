@@ -51,3 +51,6 @@ mkdir -p $GOPATH/{bin,src}
 
 # Systemd
 ![image](https://user-images.githubusercontent.com/37155987/84150533-fba06880-aa2f-11ea-8181-095630c1577a.png)
+```bash
+sudo systemctl enable goweb
+```
