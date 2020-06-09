@@ -118,3 +118,5 @@ server {
     return 404; # managed by Certbot
 }
 </pre>
+
+![image](https://user-images.githubusercontent.com/37155987/84153472-eaf1f180-aa33-11ea-9df8-4c43d55d9d23.png)
