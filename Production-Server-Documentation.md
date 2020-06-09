@@ -30,3 +30,7 @@ sudo tar xf go1.14.4.linux-amd64.tar.gz -C /usr/local/
 sudo chown -R root:root /usr/local/go
 /usr/local/go/bin/go version
 ```
+# Go User
+```bash
+sudo useradd -m go
+```
