@@ -85,3 +85,36 @@ sudo nano /etc/nginx/sites-available/covid-gym.com
 sudo nginx -s reload
 sudo certbot --nginx -d covid-gym.com -d www.covid-gym.com
 ```
+<pre>
+server {
+    server_name covid-gym.com www.covid-gym.com;
+
+    location / {
+        proxy_pass http://localhost:9990;
+    }
+
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/covid-gym.com/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/covid-gym.com/privkey.pem; # managed by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+
+}
+server {
+    if ($host = www.covid-gym.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    if ($host = covid-gym.com) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    server_name covid-gym.com www.covid-gym.com;
+    listen 80;
+    return 404; # managed by Certbot
+}
+</pre>
