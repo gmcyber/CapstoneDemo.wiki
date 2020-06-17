@@ -1,6 +1,11 @@
-# Week of 17 June
+# Week of 8 June
 This week I deployed a proof of concept "Hello World" to an ec2 instance.  I used LetsEncrypt certificates and created a systemd configuration for the go application.  Some things that came up.
 
 Go itself is running as root, via the systemd application.  I need to figure out a way to run it at reduced privileges.
 
 In the case of the hello world application, I wrote the whole thing via text editor on the server.  I need to define the development chain such that I write the code on a development box and only the application is shipped to ec2.
+
+# Week of 15 June
+Finished up the relevant chapters of Yellavula, allowing me to model a very Simple Rest application with an entity called Card.  A card is made up of a unique id, a name (like pushup) and description.  I was able to implement GET (list), POST(create) and DELETE(delete) methods.
+
+I created a Project 1 video demonstration to close out the Project 1 milestone.
