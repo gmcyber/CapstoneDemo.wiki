@@ -4,6 +4,8 @@ In this design project, I'm going to create a simple client server application t
 
 In order to address security up front, I'm going to create a Go Service that is fronted by an nginx reverse proxy that is also configured with a valid certificate.  This can be found at https://www.covid-gym.com
 
+Additionally, I will model an Exercise Card using SQLite and access that card via a very simple web interface.  The Exercise card will just have a couple fields but should illustrate how Representative State Transfer (REST) works.
+
 ## Project Plan
 * Milestone and Issues
   * [ Project 1 ](https://github.com/gmcyber/CapstoneDemo/milestone/8)
