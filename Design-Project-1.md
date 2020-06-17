@@ -13,4 +13,4 @@ Additionally, I will model an Exercise Card using SQLite and access that card vi
   * [[Build Server and Install Go]]
   * [[ Learning Go ]]
   * [[ Production Server Documentation ]]
-  * [ Project 1 Demo ]
+  * [Project 1 Demo]()
