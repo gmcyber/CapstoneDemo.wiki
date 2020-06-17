@@ -1,3 +1,4 @@
+# Week of 17 June
 This week I deployed a proof of concept "Hello World" to an ec2 instance.  I used LetsEncrypt certificates and created a systemd configuration for the go application.  Some things that came up.
 
 Go itself is running as root, via the systemd application.  I need to figure out a way to run it at reduced privileges.
