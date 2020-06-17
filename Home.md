@@ -1,3 +1,6 @@
+![image](https://user-images.githubusercontent.com/37155987/84953795-2a6aae80-b0c2-11ea-8593-3f6a80011aea.png)
+
+
 # gmcyber's Captone Wiki
 This is a sample Wiki for capstone students and will be completed in-lieu of a traditional capstone design proposal and implementation final paper.  Before hopping in, spend some time on the project [readme](https://github.com/gmcyber/CapstoneDemo/blob/master/README.md).
 ## Gmcyber
