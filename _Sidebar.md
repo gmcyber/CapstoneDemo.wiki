@@ -5,7 +5,7 @@
   * [[Design Project 1]]
   * [[Design Project 2]]
 * Weekly Notes/Reflections
-  * [17 June 2020]
+  * [[17 June 2020]]
 ---
 * Implementation
   * [[Sprint 1]]
