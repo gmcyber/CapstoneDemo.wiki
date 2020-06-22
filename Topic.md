@@ -8,3 +8,6 @@ Topic Placeholder
 > :bulb: A high level view of What has gone on before?  What are the historical and technological underpinnings of this project.  
 ## Context
 > :bulb: Where does you topic sit in the grand scheme of society and technology.  What are the global and ethical considerations associated with your topic?  Are there any mitigations you need to take?
+
+## The Plan
+> :bulb:  Here's where you succinctly layout your plan for your implementation phase.  This will include an overview of your approach, a discussion on any dependencies in terms of hardware, software, environment that might affect your project.  You will build at least four milestones within your github project with Issues and tasks that are described to the work item level.  These tasks should be detailed, easily testable and time bound to less than two weeks in duration.  Provide links to tasks and milestones within this Planning section. 
