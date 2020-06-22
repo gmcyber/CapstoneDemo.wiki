@@ -1,5 +1,8 @@
 # Restful Client - Discord Bot
-This second design project will explore other features of the Covid-Gym topic idea.  This will include researching and developing a proof of concept "bot" that serves as a client of the Covid-Gym application.
+This second design project will explore other features of the Covid-Gym topic idea.  This will include:
+* Researching and developing a proof of concept "bot" that serves as a client of the Covid-Gym application.
+* Fixing the "running as root" issue for the Go Application
+* Developing a tentative Entity Relationship Diagram for the Users, Cards and Exercises that make up the proposed application.
 
 ## Project Plan
 * Milestone and Issues
@@ -8,3 +11,4 @@ This second design project will explore other features of the Covid-Gym topic id
   * [[Discord Bot Documentation]]
   * [[ Syslogd configuration for Go Application ]]
   * [Project 2 Demo]()
+  * [ERD Diagram for Application]()
