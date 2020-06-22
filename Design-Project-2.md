@@ -1,1 +1,2 @@
-Place Holder for Project 2 Documentation
+# Restful Client - Discord Bot
+This second design project will explore other features of the Covid-Gym topic idea.  This will include researching and developing a proof of concept "bot" that serves as a client of the Covid-Gym application.
