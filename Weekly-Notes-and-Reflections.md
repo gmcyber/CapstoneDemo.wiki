@@ -13,3 +13,6 @@ Finished up the relevant chapters of Yellavula, allowing me to model a very Simp
 I created a Project 1 video demonstration to close out the Project 1 milestone.
 
 I've decided to continue on with the current topic for Project 2, feeling relatively confident and my progress to date.
+
+# Week of 22 June
+This week I spent a good deal of time researching and implementing a proof of concept discord bot and bot client.  This involved creating a developer account and application on discord and then integrating that account information with a local python application that is able to respond to events taking place in the discord workspace.  Although the initial application is in Python, I anticipate no issues converting the application to GoLang and hosting within the same production environment developed during Project 1.
