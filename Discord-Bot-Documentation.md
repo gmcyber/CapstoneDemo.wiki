@@ -13,5 +13,7 @@ The following code, prompts the user to enter their token.  In a server environm
 A Discord member who has access to the covidgym channel types a message and this results in a callback to the python application.
 
 # The Code
+The discord module does a great job abstracting the discord API from the user.  I added the getpass module in order to hide the tokan and prevent it from being inadvertently included in my open github repo.
+There are two asynchronous functions that monitor login as well as any message traffic to the covidgym channel
 * [covid-gym.py](https://github.com/gmcyber/CapstoneDemo/blob/master/discord/covid-gym.py)
 
