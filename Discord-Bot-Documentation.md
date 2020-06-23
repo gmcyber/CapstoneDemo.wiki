@@ -11,3 +11,7 @@ Discord allows one to create an API application.  This application includes
 The following code, prompts the user to enter their token.  In a server environment this would need to be in a secured configuration file
 ![image](https://user-images.githubusercontent.com/37155987/85461776-bf622180-b572-11ea-8d06-a3d0cf408131.png)
 A Discord member who has access to the covidgym channel types a message and this results in a callback to the python application.
+
+# The Code
+* [covid-gym.py](https://github.com/gmcyber/CapstoneDemo/blob/master/discord/covid-gym.py)
+
