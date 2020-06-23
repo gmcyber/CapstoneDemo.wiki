@@ -5,6 +5,7 @@
   * [[Design Project 2]]
 * [[ Weekly Notes and Reflections ]]
 * [Capstone Topic](Topic)
+* [[References]]
 
 ---
 * Implementation (CCC412)
