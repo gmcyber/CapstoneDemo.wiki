@@ -2,7 +2,7 @@
 # Topic Title
 > :bulb: Succinct and yet descriptive.  Example:  "Hacking the deaf", a deep dive into medical device security.
 # Abstract
-> :bulb: A brief description (sentence or two) of the problem and why the reader should care. A brief description of what you did. A purpose statement. Include clarifying context as necessary. A brief overview of the approach/method. A brief overview of the results.  This might be the information you add to an e-mail to accompany your paper attachment.
+> :bulb: A brief description (a paragraph or two) of the problem and why the reader should care. A brief description of what you did. A purpose statement. Include clarifying context as necessary. A brief overview of the approach/method. A brief overview of the results.  This might be the information you add to an e-mail to accompany your paper attachment.
 # Background
 > :bulb: A high level view of What has gone on before?  What are the historical and technological underpinnings of this project.  
 # Context
