@@ -16,7 +16,7 @@ I've decided to continue on with the current topic for Project 2, feeling relati
 
 # Week of 22 June
 This week I spent a good deal of time researching and implementing a proof of concept discord bot and bot client.  This involved creating a developer account and application on discord and then integrating that account information with a local python application that is able to respond to events taking place in the discord workspace.  Although the initial application is in Python, I anticipate no issues converting the application to GoLang and hosting within the same production environment developed during Project 1.  I was favorably impressed by the authentication and authorization controls that Discord demands of a Bot.
-* [[Discord Bot POC]]
+* [[Discord Bot Documentation]]
 
 Additionally, I was able to figure out how to run my go-web ("Hello World") application as a limited user on the covid-gym.com server.
 * [[Syslogd configuration for Go Application]].
