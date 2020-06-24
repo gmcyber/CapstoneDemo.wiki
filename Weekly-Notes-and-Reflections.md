@@ -10,7 +10,7 @@ In the case of the hello world application, I wrote the whole thing via text edi
 # Week of 15 June
 Finished up the relevant chapters of Yellavula, allowing me to model a very Simple Rest application with an entity called Card.  A card is made up of a unique id, a name (like pushup) and description.  I was able to implement GET (list), POST(create) and DELETE(delete) methods.
 
-I created a Project 1 video demonstration to close out the Project 1 milestone.
+I created a [Project 1 video demonstration](https://drive.google.com/open?id=1sMUbH4bV8ZkIfmuh5sOYlWL8YHTGddz9) to close out the Project 1 milestone.
 
 I've decided to continue on with the current topic for Project 2, feeling relatively confident and my progress to date.
 
