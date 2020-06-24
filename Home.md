@@ -1,5 +1,6 @@
 # gmcyber's Captone Wiki
-This is a sample Wiki for capstone students and will be completed in-lieu of a traditional capstone design proposal and implementation final paper.  Before hopping in, spend some time on the project [readme](https://github.com/gmcyber/CapstoneDemo/blob/master/README.md).  If you want to see the raw markup for this sample wiki, you can download the associated [repository](https://github.com/gmcyber/CapstoneDemo.wiki.git).
+This is a sample Wiki for capstone students and will be completed in-lieu of a traditional capstone design proposal and implementation final paper.  Before hopping in, spend some time on the project [readme](https://github.com/gmcyber/CapstoneDemo/blob/master/README.md).  If you want to see the raw markup for this sample wiki, you can download the associated repository at: 
+* https://github.com/gmcyber/CapstoneDemo.wiki.git
 ## Gmcyber
 
 > :bulb: This section captures information about the author(s).
