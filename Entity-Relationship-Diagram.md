@@ -1,1 +1,2 @@
+The following document was produced using LucidCharts and represents a draft ER diagram with the main entities illustrated.  Cardinality or the relationship between entities and fields are also shown.
 ![ER Diagram](https://github.com/gmcyber/CapstoneDemo/blob/master/dbdesign/CovidGymER.png)
