@@ -10,7 +10,9 @@
 ### Legal & Ethical
 The following Legal and Ethical Topics/Concerns will need to be addressed.
 * Data Collection
+The application will collect the username, email as will store the user's workout history and application settings.
 * Data Privacy
+Data will not be shared outside of the application
 * Terms of Service
 * Licensing of Source Code
 * End User License Agreement/Disclaimers
