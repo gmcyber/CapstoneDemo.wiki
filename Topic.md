@@ -8,8 +8,8 @@ _a Restful Go based application designed to help the deskbound stay fit and ener
 > :bulb: A high level view of What has gone on before?  What are the historical and technological underpinnings of this project.  
 # Context
 > :bulb: Where does you topic sit in the grand scheme of society and technology.  What are the global and ethical considerations associated with your topic?
-## Global and Ethical Concerns
-### Health and Safety
+## [[Global and Ethical Concerns]]
+
 
 
 # The Plan
