@@ -19,7 +19,7 @@ This week I spent a good deal of time researching and implementing a proof of co
 * [[Discord Bot Documentation]]
 
 Additionally, I was able to figure out how to run my go-web ("Hello World") application as a limited user on the covid-gym.com server.
-* [[Syslogd configuration for Go Application]].
+* [[systemd configuration for Go Application]].
 # Week of 29 June
 This week I spent some time in defining the Entities that will likely make up the application.  I used Lucid Charts to make this happen.  The diagram is database agnostic and may be implemented with a NoSQL/JSON format in lieu of a relational database.  The link to the diagram can be found [here](https://github.com/gmcyber/CapstoneDemo/wiki/Entity-Relationship-Diagram) 
 
