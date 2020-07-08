@@ -22,3 +22,7 @@ Additionally, I was able to figure out how to run my go-web ("Hello World") appl
 * [[Syslogd configuration for Go Application]].
 # Week of 29 June
 This week I spent some time in defining the Entities that will likely make up the application.  I used Lucid Charts to make this happen.  The diagram is database agnostic and may be implemented with a NoSQL/JSON format in lieu of a relational database.  The link to the diagram can be found [here](https://github.com/gmcyber/CapstoneDemo/wiki/Entity-Relationship-Diagram) 
+
+# Week of 6 July
+* This week I wrapped up Project 2 by integrating an existing Go Based Bot called [pingpong](https://github.com/bwmarrin/discordgo/tree/master/examples/pingpong) with the Bot account I created last week.  This particular Bot has more logic the python one tested last week in that it retrieves channel text and responds to the channel if it reads "ping".
+* I created a demonstration that highlighted the completion of all the issues within the [Project 2 Complete Milestone](https://github.com/gmcyber/CapstoneDemo/milestone/9)
