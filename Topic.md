@@ -1,5 +1,5 @@
 > :bulb: This represents the topic you ended up selecting after Projects 1 and 2.
-# Topic Title
+# Covid-Gym, a Restful Go based application designed to help the deskbound stay fit and energized.
 > :bulb: Succinct and yet descriptive.  Example:  "Hacking the deaf", a deep dive into medical device security.
 # Abstract
 > :bulb: A brief description (a paragraph or two) of the problem and why the reader should care. A description of what you did(CCC412). A purpose statement. Include any clarifying context as necessary. A brief overview of your approach/method. A brief overview of the results (CCC412).  This might be the information you add to an e-mail to accompany your paper attachment.
