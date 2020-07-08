@@ -26,5 +26,5 @@ This week I spent some time in defining the Entities that will likely make up th
 # Week of 6 July
 * This week I wrapped up Project 2 by integrating an existing Go Based Bot called [pingpong](https://github.com/bwmarrin/discordgo/tree/master/examples/pingpong) with the Bot account I created last week.  This particular Bot has more logic the python one tested last week in that it retrieves channel text and responds to the channel if it reads "ping".
 * I created a [demonstration](https://drive.google.com/file/d/1x2brlpRv5zxhc3uEAJ3Q1HFxsFsrvFlU/view?usp=sharing) that highlighted the completion of all the issues within the [Project 2 Complete Milestone](https://github.com/gmcyber/CapstoneDemo/milestone/9).
-* I've begun documenting any known global or ethical concerns.
+* I've begun documenting any known [[ global and ethical concerns]].
 * I'm now sure that I'd like to pursue Project 1 as the basis for my Capstone Proposal and will begin work on the Design Proposal as well as the Contextual research expected in a Capstone Project.
