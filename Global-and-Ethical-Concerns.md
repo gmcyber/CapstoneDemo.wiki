@@ -7,4 +7,10 @@
   * Kankanhalli, Atreyi. (2015). Gamification in Fitness Apps: How do Leaderboards influence Exercise?.
   * Kramarzewski, A., & Nucci, E. D. (2018). Practical game design: Learn the art of game design through applicable skills and cutting-edge insights. Birmingham, U.K.: Packt Publishing.
 
-### Legal
+### Legal & Ethical
+The following Legal and Ethical Topics/Concerns will need to be addressed.
+* Data Collection
+* Data Privacy
+* Terms of Service
+* Licensing of Source Code
+* End User License Agreement/Disclaimers
