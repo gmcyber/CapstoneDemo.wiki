@@ -9,6 +9,6 @@ This second design project will explore other features of the Covid-Gym topic id
   * [ Project 2 ]()
 * Documentation
   * [[Discord Bot Documentation]]
-  * [[ Syslogd configuration for Go Application ]]
+  * [[systemd configuration for Go Application ]]
   * [[ Entity Relationship Diagram ]]
   * [Project 2 Demo]()
