@@ -10,6 +10,7 @@ Discord allows one to create an API application.  This application includes
 
 # References Used
   * https://realpython.com/how-to-make-a-discord-bot-python/
+  * http://bwmarrin.github.io/discordgo/
 
 # Bot Operation
 The following code, prompts the user to enter their token.  In a server environment this would need to be in a secured configuration file
