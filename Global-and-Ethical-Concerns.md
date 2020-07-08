@@ -6,3 +6,5 @@
 * Sources - These two sources discuss the impact of Leaderboards on user behavior.  The concern that I wish to research is that leaderboards, if improperly designed may adversely affect health by fostering an overly competitive environment, where injury becomes more probable.  The research is mixed so an examination of these and other resources needs to be conducted before any view of other user's performance metrics are allowed.
   * Kankanhalli, Atreyi. (2015). Gamification in Fitness Apps: How do Leaderboards influence Exercise?.
   * Kramarzewski, A., & Nucci, E. D. (2018). Practical game design: Learn the art of game design through applicable skills and cutting-edge insights. Birmingham, U.K.: Packt Publishing.
+
+### Legal
