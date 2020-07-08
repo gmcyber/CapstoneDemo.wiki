@@ -1,4 +1,6 @@
 # Discord
+## References
+  * https://realpython.com/how-to-make-a-discord-bot-python/
 Discord allows one to create an API application.  This application includes
 * name: covid gym
 * client id and secret, the id is used later to register a bot
@@ -12,6 +14,13 @@ The following code, prompts the user to enter their token.  In a server environm
 ![image](https://user-images.githubusercontent.com/37155987/85461776-bf622180-b572-11ea-8d06-a3d0cf408131.png)
 A Discord member who has access to the covidgym channel types a message and this results in a callback to the python application.
 
+# Python Dependencies
+* Python3 should be installed already
+## Pip3 and packages
+```bash
+sudo apt-get install python3-pip
+sudo pip3 install discord.py
+```
 # The Python Code
 The discord module does a great job abstracting the discord API from the user.  I added the getpass module in order to hide the secret token and prevent it from being inadvertently included in my open github repo.
 There are two asynchronous functions that monitor login as well as any message traffic to the covidgym channel
