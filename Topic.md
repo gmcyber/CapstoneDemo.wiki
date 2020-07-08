@@ -1,4 +1,4 @@
-> :bulb: This represents the topic you ended up selecting after Projects 1 and 2.
+> :bulb: Congratulations! This represents the topic you ended up selecting after completion of Projects 1 and 2.
 # Covid-Gym
 _a Restful Go based application designed to help the deskbound stay fit and energized._
 > :bulb: Succinct and yet descriptive.  Example:  "Hacking the deaf", a deep dive into medical device security.
