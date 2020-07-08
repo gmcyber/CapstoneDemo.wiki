@@ -1,6 +1,5 @@
 # Discord
-## References
-  * https://realpython.com/how-to-make-a-discord-bot-python/
+
 Discord allows one to create an API application.  This application includes
 * name: covid gym
 * client id and secret, the id is used later to register a bot
@@ -8,6 +7,9 @@ Discord allows one to create an API application.  This application includes
   * To login, the Bot has a Token which is of security significance and should not be shared.  A secure way to deal with this token needs to be considered when deploying the application.
   * The bot can be public or private, in this case I'm making the Bot private which means that I as owner am the only one authorized to add it to a discord server under my control.
   * A bot also has permissions on what it can and cannot do in the environment.
+
+# References Used
+  * https://realpython.com/how-to-make-a-discord-bot-python/
 
 # Bot Operation
 The following code, prompts the user to enter their token.  In a server environment this would need to be in a secured configuration file
