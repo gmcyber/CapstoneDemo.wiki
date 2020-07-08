@@ -7,7 +7,12 @@ _a Restful Go based application designed to help the deskbound stay fit and ener
 # Background
 > :bulb: A high level view of What has gone on before?  What are the historical and technological underpinnings of this project.  
 # Context
-> :bulb: Where does you topic sit in the grand scheme of society and technology.  What are the global and ethical considerations associated with your topic?
+> :bulb: Where does you topic sit in the grand scheme of society and technology.  What are the global and ethical considerations associated with your topic?  Here you will address the following Concerns and Implications if applicable:
+* Health and Safety
+* Environmental
+* Social, Cultural and Political
+* Legal (These might be similar to the ethical concerns/implications, or might be very different!)
+* Economic (These could be anything from manufacturing concerns to disruptive macroeconomic effects from a new technology.)
 ## [[Global and Ethical Concerns]]
 
 
