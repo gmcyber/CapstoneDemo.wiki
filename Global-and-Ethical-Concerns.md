@@ -15,4 +15,5 @@ The following Legal and Ethical Topics/Concerns will need to be addressed.
   * Data will not be shared outside of the application
 * Terms of Service
 * Licensing of Source Code
+  * It is anticipated that any and all source code created specifically for the application will be Licensed using [GPLv3](https://opensource.org/licenses/GPL-3.0)
 * End User License Agreement/Disclaimers
