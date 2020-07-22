@@ -10,7 +10,7 @@
 ### Legal & Ethical
 The following Legal and Ethical Topics/Concerns will need to be addressed.
 ## Data Collection and Privacy
-The application should only collect user information required to implement application functionality.  Data for marketing purposes will not be collected.  Data will not be shared outside of the application.
+The application should only collect user information required to implement application functionality.  Data for marketing purposes will not be collected.  Data will not be shared outside of the application. PII in the form of Federated Identity provider data (e-mail address) will be stored in order to service specific users and their association with their supported identity provider.
 ## Terms of Service
 ## Licensing of Source Code
 * It is anticipated that any and all source code created specifically for the application will be Licensed using [GPLv3](https://opensource.org/licenses/GPL-3.0)
