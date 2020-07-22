@@ -15,7 +15,7 @@ The following Legal and Ethical Topics/Concerns will need to be addressed.
 
 * Sources:
   * Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (Text with EEA relevance)
-    * The GDPR is considered to be the most relevant regulation on Privacy and the standards associated with retention and protection of user data.  US Regulations lag far behind, making the GDPR a good standard for application developers.
+    * The [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679) is considered to be the most relevant regulation on Privacy and the standards associated with retention and protection of user data.  US Regulations lag far behind, making the GDPR a good standard for application developers.
 
 ## Terms of Service
 ## Licensing of Source Code
