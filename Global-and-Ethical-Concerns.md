@@ -14,8 +14,8 @@ The following Legal and Ethical Topics/Concerns will need to be addressed.
 * Mitigation The application should only collect user information required to implement application functionality.  Data for marketing purposes will not be collected.  Data will not be shared outside of the application. PII in the form of Federated Identity provider data (e-mail address) will be stored in order to service specific users and their association with their supported identity provider.
 
 * Sources:
-  * Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (Text with EEA relevance)
-    * The [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679) is considered to be the most relevant regulation on Privacy and the standards associated with retention and protection of user data.  US Regulations lag far behind, making the GDPR a good standard for application developers.
+  * The [GDPR](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32016R0679) is considered to be the most relevant regulation on Privacy and the standards associated with retention and protection of user data.  US Regulations lag far behind, making the GDPR a good standard for application developers.
+    *Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (Text with EEA relevance)
 
 ## Terms of Service
 ## Licensing of Source Code
