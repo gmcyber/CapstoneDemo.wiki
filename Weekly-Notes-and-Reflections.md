@@ -28,3 +28,8 @@ This week I spent some time in defining the Entities that will likely make up th
 * I created a [demonstration](https://drive.google.com/file/d/1x2brlpRv5zxhc3uEAJ3Q1HFxsFsrvFlU/view?usp=sharing) that highlighted the completion of all the issues within the [Project 2 Complete Milestone](https://github.com/gmcyber/CapstoneDemo/milestone/9).
 * I've begun documenting any known [[ global and ethical concerns]].
 * I'm now sure that I'd like to pursue Project 1 as the basis for my Capstone Proposal and will begin work on the Design Proposal as well as the Contextual research expected in a Capstone Project.
+
+# Week of 13 July
+* Exploring two more ethical concerns related to Privacy
+  *  The imperative to only store that data that is required for application functionality as opposed to market research that targets the user
+  *  Privacy concerns related to storing user credentials and other PII.
