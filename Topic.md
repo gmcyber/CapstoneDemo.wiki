@@ -2,7 +2,20 @@
 # Covid-Gym _a Secure RESTful GO based service designed to help the deskbound stay fit and connected to peers._
 > :bulb: Succinct and yet descriptive.  Example:  "Hacking the deaf", a deep dive into medical device security.
 # Abstract
-> :bulb: A brief description (a paragraph or two) of the problem and why the reader should care. A description of what you did(CCC412). A purpose statement. Include any clarifying context as necessary. A brief overview of your approach/method. A brief overview of the results (CCC412).  This might be the information you add to an e-mail to accompany your paper attachment.
+> :bulb: A brief description (a paragraph or two) of the problem and why the reader should care. If this is CCC412, augment this abstract with a description of what you did and provide an overview of your results. A purpose statement. Include any clarifying context as necessary. A brief overview of your approach/method. This might be the information you add to an e-mail to accompany your paper attachment.
+
+This project explores the security and an implementation of a modern RESTful web service from the the perspectives of a systems administrator, security professional and programmer and attempts to tie all together for use as a realistic primer for those interested the systems, security and programming.
+
+The actual program, a fitness application aims to be beneficial to those who use it and will also illustrate a minimalist and privacy focused approach to user data acquisition and storage
+
+The technology involved includes: 
+* A cloud service provider (AWS)
+* A web service that is implemented in the Go Programming Language.
+* Integration software (bots) implemented in python and Go that are used to connect applications and leverage their authentication schemes such as discord and slack to the web service.
+
+This project is useful from the standpoint that most documentation and tutorials do  not span all three (security, systems administration, programming) domains and it is typically left to the implementer to tie together documentation necessary to code, secure and deploy a modern web service. 
+
+
 # Background
 > :bulb: A high level view of What has gone on before?  What are the historical and technological underpinnings of this project.  
 # Context
