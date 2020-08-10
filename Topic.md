@@ -13,7 +13,7 @@ The technology involved includes:
 * A web service that is implemented in the Go Programming Language.
 * Integration software (bots) implemented in python and Go that are used to connect applications and leverage their authentication schemes such as discord and slack to the web service.
 
-This project is useful from the standpoint that most documentation and tutorials do  not span all three (security, systems administration, programming) domains and it is typically left to the implementer to tie together documentation necessary to code, secure and deploy a modern web service. 
+This project is useful from the standpoint that most documentation and tutorials do  not span all three (security, systems administration, programming) domains and it is typically left to the implementer to tie together documentation necessary to code, secure and deploy a modern web service. Configurations, build documents and source code will all be publicly available.
 
 
 # Background
