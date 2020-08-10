@@ -19,6 +19,9 @@ This project is useful from the standpoint that most documentation and tutorials
 # Background
 > :bulb: A high level view of What has gone on before?  What are the historical and technological underpinnings of this project.  
 # Context
+:construction: 
+
+
 > :bulb: Where does you topic sit in the grand scheme of society and technology.  What are the global and ethical considerations associated with your topic?  Here you will address the following Concerns and Implications if applicable:
 > > * Health and Safety
 > > * Environmental
