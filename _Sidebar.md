@@ -1,5 +1,5 @@
 * [Home](Home)
-* Design (CCC410)
+# Design (CCC410)
   * [Topic Ideas](https://github.com/gmcyber/CapstoneDemo/wiki#capstone-topic-ideas)
   * [[Design Project 1]]
   * [[Design Project 2]]
@@ -8,7 +8,7 @@
 * [[References]]
 
 ---
-* Implementation (CCC412)
+# Implementation (CCC412)
   * [[Sprint 1]]
   * [[Sprint 2]]
   * [[Sprint 3]]
