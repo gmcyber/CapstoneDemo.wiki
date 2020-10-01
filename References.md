@@ -8,5 +8,5 @@
 | |  This will be an important reference for the C++ console client |
 | [3](references#3) | Fielding, Roy Thomas. Architectural Styles and the Design of Network-Based Software Architectures. UNIVERSITY OF CALIFORNIA, IRVINE, 2000. https://www.ics.uci.edu/~fielding/pubs/dissertation/fielding_dissertation_2up.pdf. 
 | | Fielding coined and described REST in his PhD dissertation |
-| [4](references#4) | 
-| |
+| [4](references#4) |Asjes, P. (2016). Building Slack bots: Create powerful, useful, fast, and fun chat bots that make Slack better. Birmingham, UK: Packt Publishing.| 
+||One of the only texts on the creation and communication of Slack Bots|
