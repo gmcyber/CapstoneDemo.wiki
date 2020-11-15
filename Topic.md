@@ -20,7 +20,7 @@ This project is useful from the standpoint that most documentation and tutorials
 > :bulb: A high level view of What has gone on before?  What are the historical and technological underpinnings of this project.  
 :construction: 
 ## Card based Fitness Games
-The card based fitness games that my project is based upon were those used by Marine Reconnaissance Units.  These were know specifically as the Recon and [Short](https://github.com/gmcyber/CapstoneDemo/wiki/references#5) and long card lists.  
+The card based fitness games that my project is based upon were those used by Marine Reconnaissance Units.  These were know specifically as the Recon and Short and long card lists.  Though officially documented in [MARSCOC 2009](https://github.com/gmcyber/CapstoneDemo/wiki/references#5), I was exposed to these lists as early as 1987. A commercial variant of this concept was the FitDeck Bodyweight exercise system, which was acquired by another company in 2014 which also no longer appears to be a business entity.  That said, these cards were popular in the early 2000's and are still available from [Amazon](https://www.amazon.com/Fitdeck-Illustrated-Exercise-Playing-Workouts/dp/B002XPEVLO/ref=sr_1_2?dchild=1&keywords=FITDECK&qid=1605452763&sr=8-2&th=1).
 ## Web Services, a historical View
 ## RESTful
 ## Go
