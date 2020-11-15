@@ -20,7 +20,7 @@ This project is useful from the standpoint that most documentation and tutorials
 > :bulb: A high level view of What has gone on before?  What are the historical and technological underpinnings of this project.  
 :construction: 
 ## Card based Fitness Games
-The card based fitness games that my project is based upon were those used by Marine Reconnaissance Units.  These were know specifically as the Recon and Short and long card lists.  
+The card based fitness games that my project is based upon were those used by Marine Reconnaissance Units.  These were know specifically as the Recon and [Short](https://github.com/gmcyber/CapstoneDemo/wiki/references#5) and long card lists.  
 ## Web Services, a historical View
 ## RESTful
 ## Go
