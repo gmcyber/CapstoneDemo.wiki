@@ -10,3 +10,5 @@
 | | Fielding coined and described REST in his PhD dissertation |
 | [4](references#4) |[Asjes, P. (2016). Building Slack bots: Create powerful, useful, fast, and fun chat bots that make Slack better. Birmingham, UK: Packt Publishing.](https://learning.oreilly.com/library/view/building-slack-bots/9781786460806/)| 
 ||One of the only texts on the creation and communication of Slack Bots|
+| [5](references#5) |[UNITED STATES MARINE CORPS MARINE SPECIAL OPERATIONS SCHOOL (2009). MARSOC ASSESSMENT AND SELECTION (A&S) PREPARATION GUIDE.](https://www.marsoc.marines.mil/Portals/31/Documents/AssessmentandSelection-Prep-Guide.pdf)| 
+||One of the few official references to the short lists|
