@@ -9,4 +9,5 @@ Sprint 1 is an unplanned for deep dive into the data stored within the Google Fi
   * [[Activity to Google Earth]]
   * [[Smart Scale]]
   * [[REST and the Oauth Playground ]]
+  * [[Rebaselin
   * [[Sprint 1 - Report ]]
