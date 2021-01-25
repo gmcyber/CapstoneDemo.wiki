@@ -4,7 +4,7 @@
 * [Milestone and Issues]()
   * [Sprint X]()
 * Documentation
-  * [Item1]()
+  * [[Google Fit Takeout Analysis]]
   * [Item2]()
   * [Item3]()
   * [Sprint X Demo]() (Video in GoogleDrive)
