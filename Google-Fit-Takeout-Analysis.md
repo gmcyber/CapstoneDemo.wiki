@@ -1,0 +1,1 @@
+In this task, I will turn on every monitoring feature on the TicWatch starting on January 25.  I will compare and contrast this with historical data captured since the December 2018, identifying any new data sources as well as examplar data.
