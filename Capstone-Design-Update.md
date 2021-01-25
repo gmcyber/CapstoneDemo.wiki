@@ -1,6 +1,6 @@
 Two things that will affect my Capstone, hopefully for the better.
 
-So over holiday, I came to the realization that adding yet another notification stream for a potential user to look at is problematic for those who are over-notified, distracted and likely over-connected.
+So over winter break, I came to the realization that adding yet another notification stream for a potential user to look at is problematic for those who are over-notified, distracted and likely over-connected.
 
 I also discovered the wealth of information produced by google fit supported devices or those non-google applications that the user has allowed to synchronize their data to google fit.  I have data produced by two wearOS devices since 2018, much of which is not readily accessible to one using their android phone or wearOS (Watch) to look at their fitness data.
 
