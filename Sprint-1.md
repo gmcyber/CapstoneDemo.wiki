@@ -6,5 +6,5 @@
   * [[Google Fit Takeout Analysis]]
   * [[Activity to Google Earth]]
   * [[Smart Scale]]
-  * [[REST and the Oauth Playground ]]()
+  * [[REST and the Oauth Playground ]]
   * [[Sprint 1 - Report ]]
