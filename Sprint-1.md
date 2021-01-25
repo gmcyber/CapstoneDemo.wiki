@@ -5,5 +5,5 @@
 * Documentation
   * [[Google Fit Takeout Analysis]]
   * [[Activity to Google Earth]]
-  * [Item3]()
+  * [[Smart Scale]]
   * [Sprint X Demo]() (Video in GoogleDrive)
