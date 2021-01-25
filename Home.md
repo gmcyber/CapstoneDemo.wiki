@@ -10,7 +10,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [email](mailto:dpaden@champlain.edu)
 
 # [[ Capstone Design (CCC-410) ]]
-> :bulb At the end of CCC410, the design documentation was moved to its own page in order to de-clutter the landing page for the wiki.
+> :bulb: At the end of CCC410, the design documentation was moved to its own page in order to de-clutter the landing page for the wiki.
 
 # Capstone Implementation (CCC-412)
 
