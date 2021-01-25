@@ -24,6 +24,13 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 * [[ References ]]
 
 # Capstone Implementation (CCC-412)
+* [[Capstone Design Update]]
+* [[Weekly Reflections ]]
+* [[Sprint 1 ]]
+* [[Sprint 2 ]]
+* [[Sprint 3 ]]
+* [[Sprint 4 ]]
+
 ## Capstone Documentation Resources
 > :bulb:  Here are some resources I find useful in creating online capstone documentation
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
