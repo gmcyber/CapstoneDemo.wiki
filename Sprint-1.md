@@ -2,7 +2,7 @@
 
 # Project Plan
 * [Project Kanban](https://github.com/gmcyber/CapstoneDemo/projects/3)
-* Documentation
+* Tasks, Objectives and Documentation
   * [[Google Fit Takeout Analysis]]
   * [[Activity to Google Earth]]
   * [[Smart Scale]]
