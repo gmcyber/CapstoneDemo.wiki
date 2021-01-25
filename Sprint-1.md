@@ -6,4 +6,5 @@
   * [[Google Fit Takeout Analysis]]
   * [[Activity to Google Earth]]
   * [[Smart Scale]]
-  * [Sprint X Demo]() (Video in GoogleDrive)
+  * [[REST and the Oauth Playground ]]()
+  * [[Sprint 1 - Report ]]
