@@ -4,6 +4,6 @@
 * [Project Kanban](https://github.com/gmcyber/CapstoneDemo/projects/3)
 * Documentation
   * [[Google Fit Takeout Analysis]]
-  * [[Activity to Google Earth]]()
+  * [[Activity to Google Earth]]
   * [Item3]()
   * [Sprint X Demo]() (Video in GoogleDrive)
