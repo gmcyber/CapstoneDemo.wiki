@@ -4,7 +4,7 @@ So over winter break, I came to the realization that adding yet another notifica
 
 I also discovered the wealth of information produced by google fit supported devices or those non-google applications that the user has allowed to synchronize their data to google fit.  I have data produced by two wearOS devices since 2018, much of which is not readily accessible to one using their android phone or wearOS (Watch) to look at their fitness data.
 
-[tic](tic.jpg)
+![](tic.jpg)
 
 I will spend at least a single sprint this semester analyzing, parsing, plotting and visualizing this data.  If it is as rich as I expect, my Capstone will take a more analytical direction using data pulled from Google Fit.
 
