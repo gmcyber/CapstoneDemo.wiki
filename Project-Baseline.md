@@ -1,0 +1,1 @@
+Due to changes in my ideas on application notification and possibly due to new features from integration of the GoogleFit datastore, the Abstract and other design documentation may need significant update.  I will make my updates to necessary design documentation in Week 5 and update Sprint 2 - 4 objectives as necessary.
