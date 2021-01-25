@@ -16,6 +16,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 
 * [[Capstone Design Update]]
 * [[Weekly Reflections ]]
+* [Implementation Project Kanban](https://github.com/gmcyber/CapstoneDemo/projects/3)
 * [[Sprint 1 ]]
 * [[Sprint 2 ]]
 * [[Sprint 3 ]]
